@@ -1,0 +1,8 @@
+services:
+  app:
+    build:
+      context: .
+    image: iso27001-control-validator:local
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
